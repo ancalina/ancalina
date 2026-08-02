@@ -1,4 +1,4 @@
-# Ancalina
+# Ancalina (Taekyung)
 
 I work on firmware reverse engineering, emulation, and preservation of legacy mobile software.
 
