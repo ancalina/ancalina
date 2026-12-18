@@ -1,19 +1,8 @@
-# Ancalina (Taekyung)
+### ancalina
 
-I work on firmware reverse engineering, emulation, and preservation of legacy mobile software.
+build some shits. mostly breaking, emulating, or reviving old phones that didn't ask for it.
 
-## Current Project
-
-### [MSM5xxx Emulator](https://github.com/ancalina/msm5xxx-emulator)
-
-A preservation-focused emulator for Qualcomm MSM5000, MSM5100, and MSM5500 feature-phone firmware.
-
-The project reconstructs undocumented hardware behavior from firmware evidence without distributing proprietary firmware.
-
-## Interests
-
-- Firmware reverse engineering
-- Legacy mobile platforms
-- Hardware and software emulation
-- Digital preservation
-- Android and iOS system modification
+**stuff i've made**
+- [msm5xxx-emulator](https://github.com/ancalina/msm5xxx-emulator) — booting ancient Qualcomm feature-phone firmware in QEMU
+- [WMDroid](https://github.com/ancalina/WMDroid) — turning Android into Windows Mobile for no good reason
+- [iOSIP](https://github.com/ancalina/iOSIP) — shoving SIP calling into the stock iOS 6 Phone app
